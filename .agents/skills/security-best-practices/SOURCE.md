@@ -1,0 +1,2 @@
+Source: https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-best-practices
+Unmodified entrypoint and two relevant frontend JavaScript/React references. Apache-2.0 license retained. Other language/backend references are not bundled: this is a frontend-focused subset. If building a backend later, obtain and review the appropriate matching references before claiming a framework-specific audit.

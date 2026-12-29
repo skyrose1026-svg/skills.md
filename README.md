@@ -1,2 +1,15 @@
 # skills.md
-skills file for codex
+
+A curated, reusable skills library for Codex and other compatible coding agents.
+
+## Contents
+
+See [SKILLS.md](SKILLS.md) for the source-pinned list, local adaptations and when to use each skill. Actual skill folders live in [.agents/skills](.agents/skills).
+
+## Use in a project
+
+Copy just the relevant skill folders (including their references, licenses and SOURCE.md files) into the project's .agents/skills/ directory. Keep project-specific instructions in that project's AGENTS.md. Existing global skills do not need to be duplicated.
+
+Open a new Codex session in the target repository and check available skills with /skills. Use e.g. $frontend-design or $cinematic-web-media for an applicable task. Merely referencing this repository's URL does not install its skills.
+
+This library contains static documentation only, not an installer. Review instructions before use. Don't execute optional external commands automatically. The original authors retain their licenses; adapted files identify the source and changes. No client-specific or sensitive material belongs here.

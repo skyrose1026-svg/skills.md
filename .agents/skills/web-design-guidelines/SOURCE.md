@@ -1,0 +1,2 @@
+Original skill: https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines
+Repository README declares MIT. The retained license notice comes from the pinned Vercel web-interface-guidelines source bundled by this skill. The upstream skill is unmodified. The update-snapshot procedure is maintenance-only; do not execute it during a normal review.
