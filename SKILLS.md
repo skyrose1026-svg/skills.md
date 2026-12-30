@@ -17,8 +17,15 @@ Select only the skills relevant to a task, to avoid unnecessary context and repe
 | [find-skills](.agents/skills/find-skills/SKILL.md) | Project-aware discovery and vetting of missing high-quality skills | [Vercel, pinned](https://github.com/vercel-labs/skills/blob/d39719a60cc463f507bec94c362b15b2bdd08a4e/skills/find-skills/SKILL.md) — standalone adaptation, MIT |
 | [be-delusional](.agents/skills/be-delusional/SKILL.md) | Explicitly requested ambitious goal reframing with preserved constraints and proof | [Dan McAteer, pinned](https://github.com/DannyMac180/skills/blob/c664d65d44b9a222ff0e928cd814f8627957166e/be-delusional/SKILL.md) — upstream, MIT, opt-in only |
 | [ponytail](.agents/skills/ponytail/SKILL.md) | Smallest complete fix or implementation, reuse and root-cause checks | [DietrichGebert, pinned](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail/SKILL.md) — instruction-only adaptation, MIT |
+| [seo-audit](.agents/skills/seo-audit/SKILL.md) | Check indexing, technical SEO and page content | [coreyhaines31/marketingskills, pinned](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/seo-audit) — MIT, static edition |
+| [copywriting](.agents/skills/copywriting/SKILL.md) | Draft accurate page copy and calls to action | [coreyhaines31/marketingskills, pinned](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/copywriting) — MIT, static edition |
+| [site-architecture](.agents/skills/site-architecture/SKILL.md) | Plan hierarchy, navigation, URLs and internal links | [coreyhaines31/marketingskills, pinned](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/site-architecture) — MIT, static edition |
+| [writing-plans](.agents/skills/writing-plans/SKILL.md) | Break a multi-step brief into testable tasks | [obra/superpowers, pinned](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans) — MIT, static edition |
+| [vercel-react-best-practices](.agents/skills/vercel-react-best-practices/SKILL.md) | Review performance in React or Next.js | [vercel-labs/agent-skills, pinned](https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices) — MIT, static edition |
 
 ## How to use
+
+See [the web project selection rules](global/AGENTS.md) for the recommended workflow.
 Use ponytail for focused coding changes where reuse and simplicity matter. Pair with systematic-debugging when root cause is uncertain; don't use brevity as an excuse to omit agreed functionality, security, accessibility or required verification.
 
 Use be-delusional only when explicitly invoked to challenge a project or improvement goal before implementation. Review the rewritten prompt before running it; avoid automatic scope growth or repeated expensive planning.
@@ -31,4 +38,4 @@ For a new site, use frontend-design or frontend-app-builder; use design-md to ca
 
 The React optimization skill is optional if the actual project uses React; avoid adding frameworks solely to use a skill. Project-specific details stay in that project's own skill.
 
-No executable scripts or runtime installations are included. The security skill bundles only JavaScript/React frontend guidance; obtain other relevant official references if a future project needs them. The two standalone adaptations deliberately avoid unbundled scripts and sibling invocations. Consult the per-skill SOURCE.md for changes and pinned versions.
+No executable scripts or runtime installations are included. The security skill bundles only JavaScript/React frontend guidance; obtain other relevant official references if a future project needs them. The standalone adaptations deliberately avoid unbundled scripts and sibling invocations. Consult the per-skill SOURCE.md for changes and pinned versions.
