@@ -10,9 +10,15 @@ Select only the skills relevant to a task, to avoid unnecessary context and repe
 | [systematic-debugging](.agents/skills/systematic-debugging/SKILL.md) | Reproduce and isolate bugs, verify the fix | [obra, pinned](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging) — standalone adaptation, MIT |
 | [security-best-practices](.agents/skills/security-best-practices/SKILL.md) | Explicit security review or secure-by-default frontend work | [OpenAI, pinned](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-best-practices) — upstream skill with JS/React frontend references, Apache-2.0 |
 | [cinematic-web-media](.agents/skills/cinematic-web-media/SKILL.md) | Optional video tours and fast accessible media experiences | Original project-independent skill; no client-specific content |
+| [impeccable](.agents/skills/impeccable/SKILL.md) | Critique, improve typography/layout and remove generic visual patterns | [Pinned source](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/.agent/skills/impeccable/SKILL.md) — standalone adaptation, Apache-2.0 |
+| [ui-ux-pro-max](.agents/skills/ui-ux-pro-max/SKILL.md) | Select industry-specific design patterns, palette and typography using static CSVs | [Pinned source](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6/.claude/skills/ui-ux-pro-max/SKILL.md) — standalone adaptation, MIT |
+| [frontend-app-builder](.agents/skills/frontend-app-builder/SKILL.md) | Translate approved visual mockup into faithful browser-tested implementation | [Pinned source](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md) — standalone adaptation, MIT (declared in upstream plugin manifest) |
+| [design-md](.agents/skills/design-md/SKILL.md) | Document and preserve the approved visual identity across pages | [Pinned source](https://github.com/google-labs-code/stitch-skills/blob/5f0a59a4b58fd4e1eac60b95447bfb8005412902/plugins/stitch-utilities/skills/design-md/SKILL.md) — standalone adaptation, Apache-2.0 |
 
 ## How to use
 For new UI, apply frontend-design. For user-facing code, run actual browser checks with webapp-testing when available and use web-design-guidelines for a targeted UX audit. Invoke systematic-debugging on real bugs and security-best-practices for a security-specific task. For video-centered web experiences, add cinematic-web-media.
+
+For a new site, use frontend-design or frontend-app-builder; use design-md to capture the approved visual language and UI/UX Pro Max when specific industry design choices need reference. Use impeccable for focused critique or final visual polish, not as an automatic extra step on backend work. These four static editions intentionally omit upstream scripts; the UI/UX Pro Max data is text reference only.
 
 The React optimization skill is optional if the actual project uses React; avoid adding frameworks solely to use a skill. Project-specific details stay in that project's own skill.
 
