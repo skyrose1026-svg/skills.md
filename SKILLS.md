@@ -15,8 +15,11 @@ Select only the skills relevant to a task, to avoid unnecessary context and repe
 | [frontend-app-builder](.agents/skills/frontend-app-builder/SKILL.md) | Translate approved visual mockup into faithful browser-tested implementation | [Pinned source](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md) — standalone adaptation, MIT (declared in upstream plugin manifest) |
 | [design-md](.agents/skills/design-md/SKILL.md) | Document and preserve the approved visual identity across pages | [Pinned source](https://github.com/google-labs-code/stitch-skills/blob/5f0a59a4b58fd4e1eac60b95447bfb8005412902/plugins/stitch-utilities/skills/design-md/SKILL.md) — standalone adaptation, Apache-2.0 |
 | [find-skills](.agents/skills/find-skills/SKILL.md) | Project-aware discovery and vetting of missing high-quality skills | [Vercel, pinned](https://github.com/vercel-labs/skills/blob/d39719a60cc463f507bec94c362b15b2bdd08a4e/skills/find-skills/SKILL.md) — standalone adaptation, MIT |
+| [be-delusional](.agents/skills/be-delusional/SKILL.md) | Explicitly requested ambitious goal reframing with preserved constraints and proof | [Dan McAteer, pinned](https://github.com/DannyMac180/skills/blob/c664d65d44b9a222ff0e928cd814f8627957166e/be-delusional/SKILL.md) — upstream, MIT, opt-in only |
 
 ## How to use
+Use be-delusional only when explicitly invoked to challenge a project or improvement goal before implementation. Review the rewritten prompt before running it; avoid automatic scope growth or repeated expensive planning.
+
 At project kickoff or when a new specialized capability is needed, invoke find-skills to select relevant installed skills or research a specific gap. Check verified popularity, exact source, licensing, compatibility and security; prefer approved local skills and only install new ones with permission. Skip unnecessary discovery on routine edits.
 
 For new UI, apply frontend-design. For user-facing code, run actual browser checks with webapp-testing when available and use web-design-guidelines for a targeted UX audit. Invoke systematic-debugging on real bugs and security-best-practices for a security-specific task. For video-centered web experiences, add cinematic-web-media.
