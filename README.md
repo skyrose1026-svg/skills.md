@@ -16,7 +16,7 @@ This library contains static documentation only, not an installer. Review instru
 
 ## Reuse across Codex projects
 
-For a user account on a separate computer, copy the ten folders below from .agents/skills/ to ~/.agents/skills/ if missing. Merge [the web project rules](global/AGENTS.md) into ~/.codex/AGENTS.md (or the configured CODEX_HOME). Preserve existing instructions and avoid duplicate copies. Verify the skill list in a fresh session.
+For a user account on a separate computer, copy relevant folders below from .agents/skills/ to ~/.agents/skills/ if missing. Merge [the web project rules](global/AGENTS.md) into ~/.codex/AGENTS.md (or the configured CODEX_HOME). Preserve existing instructions and avoid duplicate copies. Verify the skill list in a fresh session.
 
 - frontend-design
 - webapp-testing
@@ -27,4 +27,12 @@ For a user account on a separate computer, copy the ten folders below from .agen
 - copywriting
 - site-architecture
 - writing-plans
+- project-workflow
+- executing-plans
+- verification-before-completion
+- finishing-a-development-branch
 - vercel-react-best-practices
+
+## Repeatable development workflow
+
+[Project workflow](.agents/skills/project-workflow/SKILL.md) is the entry point. Copy the whole folder (including its templates) and the relevant supporting skills into the target project, or your user skill directory. Start a session with `$project-workflow Start or resume this project. [goal]`. Use the short path for routine changes, plan-only mode for prompts, and checkpoints to resume. No automation runs in the background and no client repo is changed by this library alone.
