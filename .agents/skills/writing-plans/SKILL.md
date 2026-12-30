@@ -44,7 +44,7 @@ independently testable deliverable.
 - "Run it to make sure it fails" - step
 - "Implement the minimal code to make the test pass" - step
 - "Run the tests and make sure they pass" - step
-- "Commit" - step
+- "Commit, only if authorized" - optional step
 
 ## Plan Document Header
 
@@ -126,7 +126,7 @@ algorithm they do not determine.
 Run: `pytest tests/path/test.py::test_name -v`
 Expected: PASS
 
-- [ ] **Step 5: Commit**
+- [ ] **Step 5: If authorized, commit the verified changes; otherwise record the checkpoint**
 
 ```bash
 git add tests/path/test.py src/path/file.py
@@ -175,4 +175,4 @@ If you find issues, fix them inline. No need to re-review — just fix and move 
 
 ## Handoff
 
-If implementation is requested, proceed through the plan within the agreed scope. Otherwise deliver the plan. Summarize completed checks, decisions and unresolved questions for the client.
+If implementation is requested, use executing-plans when installed and proceed through the plan within the agreed scope. Otherwise deliver the plan. Summarize completed checks, decisions and unresolved questions for the client.
