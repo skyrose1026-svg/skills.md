@@ -1,0 +1,5 @@
+interface:
+  display_name: "Be Delusional"
+  short_description: "Reframe a goal into an ambitious, testable planning prompt."
+policy:
+  allow_implicit_invocation: false
