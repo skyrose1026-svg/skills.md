@@ -22,8 +22,14 @@ Select only the skills relevant to a task, to avoid unnecessary context and repe
 | [site-architecture](.agents/skills/site-architecture/SKILL.md) | Plan hierarchy, navigation, URLs and internal links | [coreyhaines31/marketingskills, pinned](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/site-architecture) — MIT, static edition |
 | [writing-plans](.agents/skills/writing-plans/SKILL.md) | Break a multi-step brief into testable tasks | [obra/superpowers, pinned](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans) — MIT, static edition |
 | [vercel-react-best-practices](.agents/skills/vercel-react-best-practices/SKILL.md) | Review performance in React or Next.js | [vercel-labs/agent-skills, pinned](https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices) — MIT, static edition |
+| [executing-plans](.agents/skills/executing-plans/SKILL.md) | Carry out an approved plan with checkpoints and tests | [obra/superpowers, pinned](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/executing-plans) — MIT, static adaptation |
+| [verification-before-completion](.agents/skills/verification-before-completion/SKILL.md) | Require fresh evidence before declaring success | [obra/superpowers, pinned](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion) — MIT, static adaptation |
+| [finishing-a-development-branch](.agents/skills/finishing-a-development-branch/SKILL.md) | Preserve work and hand off verified changes for authorized integration | [obra/superpowers, pinned](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/finishing-a-development-branch) — MIT, static adaptation |
+| [project-workflow](.agents/skills/project-workflow/SKILL.md) | Repeatable coding session and project lifecycle across the library | Original routing skill with templates |
 
 ## How to use
+
+Start or resume substantial project work with [project-workflow](.agents/skills/project-workflow/SKILL.md). For simple edits, use only relevant steps. Writing-plans is already included; don't duplicate it.
 
 See [the web project selection rules](global/AGENTS.md) for the recommended workflow.
 Use ponytail for focused coding changes where reuse and simplicity matter. Pair with systematic-debugging when root cause is uncertain; don't use brevity as an excuse to omit agreed functionality, security, accessibility or required verification.
