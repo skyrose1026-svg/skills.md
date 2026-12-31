@@ -25,6 +25,7 @@ Select only the skills relevant to a task, to avoid unnecessary context and repe
 | [executing-plans](.agents/skills/executing-plans/SKILL.md) | Carry out an approved plan with checkpoints and tests | [obra/superpowers, pinned](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/executing-plans) — MIT, static adaptation |
 | [verification-before-completion](.agents/skills/verification-before-completion/SKILL.md) | Require fresh evidence before declaring success | [obra/superpowers, pinned](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion) — MIT, static adaptation |
 | [finishing-a-development-branch](.agents/skills/finishing-a-development-branch/SKILL.md) | Preserve work and hand off verified changes for authorized integration | [obra/superpowers, pinned](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/finishing-a-development-branch) — MIT, static adaptation |
+| [web-motion-design](.agents/skills/web-motion-design/SKILL.md) | Purposeful scroll reveals, micro-interactions, accessible motion and performance verification | Original instruction-only guide; [source notes](.agents/skills/web-motion-design/SOURCE.md) |
 | [project-workflow](.agents/skills/project-workflow/SKILL.md) | Repeatable coding session and project lifecycle across the library | Original routing skill with templates |
 
 ## How to use
@@ -41,6 +42,8 @@ At project kickoff or when a new specialized capability is needed, invoke find-s
 For new UI, apply frontend-design. For user-facing code, run actual browser checks with webapp-testing when available and use web-design-guidelines for a targeted UX audit. Invoke systematic-debugging on real bugs and security-best-practices for a security-specific task. For video-centered web experiences, add cinematic-web-media.
 
 For a new site, use frontend-design or frontend-app-builder; use design-md to capture the approved visual language and UI/UX Pro Max when specific industry design choices need reference. Use impeccable for focused critique or final visual polish, not as an automatic extra step on backend work. These four static editions intentionally omit upstream scripts; the UI/UX Pro Max data is text reference only.
+
+For requested animation or motion polish, use web-motion-design and relevant browser verification. Prefer native CSS and existing tooling; do not activate or install animation libraries solely because a reference mentions them.
 
 The React optimization skill is optional if the actual project uses React; avoid adding frameworks solely to use a skill. Project-specific details stay in that project's own skill.
 
