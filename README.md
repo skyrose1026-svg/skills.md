@@ -21,6 +21,7 @@ For a user account on a separate computer, copy relevant folders below from .age
 - frontend-design
 - webapp-testing
 - web-design-guidelines
+- web-motion-design (when animation is needed)
 - impeccable
 - ui-ux-pro-max
 - seo-audit
